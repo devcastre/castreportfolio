@@ -1,0 +1,33 @@
+
+
+export default function Skills() {
+  return (
+    <main className="flex flex-col items-center">
+        <h1 className="my-16">SERVICES</h1>
+        <div className="grid grid-cols-3 gap-20">
+
+            <div className="flex flex-col h-75 w-62 justify-center items-center gap-12 rounded-2xl bg-(--bg-color) shadow-[inset_-9px_9px_11px_#959595,inset_9px_-9px_11px_#ffffff] animate-indent scroll-view">
+
+                <img src="Icons/ui-ux.png" alt="uiux" className="skills"/>
+                <h6 className="text-2xl">UI/UX DESIGN</h6>
+
+            </div>
+
+            <div class="flex flex-col h-75 w-62 justify-center items-center gap-12 rounded-2xl bg-(--bg-color) shadow-[inset_-9px_9px_11px_#959595,inset_9px_-9px_11px_#ffffff] animate-indent scroll-view">
+
+                <img src="Icons/drafting.png" alt="draft" className="skills"/>
+                <h6 className="text-2xl">CAD DRAFTING</h6>
+
+            </div>
+
+            <div class="flex flex-col h-75 w-62 justify-center items-center gap-12 rounded-2xl bg-(--bg-color) shadow-[inset_-9px_9px_11px_#959595,inset_9px_-9px_11px_#ffffff] animate-indent scroll-view">
+
+                <img src="Icons/coding.png" alt="code" className="skills"/>
+                <h6 className="text-2xl">WEB DESIGN</h6>
+
+            </div>    
+
+        </div>       
+    </main>
+  )
+}
