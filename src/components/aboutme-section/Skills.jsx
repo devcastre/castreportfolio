@@ -1,3 +1,4 @@
+import Image from "next/image";
 
 
 export default function Skills() {
@@ -8,21 +9,37 @@ export default function Skills() {
 
             <div className="flex flex-col h-75 w-62 justify-center items-center gap-12 rounded-2xl bg-(--bg-color) shadow-[inset_-9px_9px_11px_#959595,inset_9px_-9px_11px_#ffffff] animate-indent scroll-view">
 
-                <img src="Icons/ui-ux.png" alt="uiux" className="skills"/>
+
+                <Image
+                    src='/images/Services/ui-ux.png'
+                    alt='uiux'
+                    width={100}  
+                    height={100}
+                />   
                 <h6 className="text-2xl">UI/UX DESIGN</h6>
 
             </div>
 
-            <div class="flex flex-col h-75 w-62 justify-center items-center gap-12 rounded-2xl bg-(--bg-color) shadow-[inset_-9px_9px_11px_#959595,inset_9px_-9px_11px_#ffffff] animate-indent scroll-view">
+            <div className="flex flex-col h-75 w-62 justify-center items-center gap-12 rounded-2xl bg-(--bg-color) shadow-[inset_-9px_9px_11px_#959595,inset_9px_-9px_11px_#ffffff] animate-indent scroll-view">
 
-                <img src="Icons/drafting.png" alt="draft" className="skills"/>
+                <Image
+                    src='/images/Services/drafting.png'
+                    alt='drafting'
+                    width={100}  
+                    height={100}
+                /> 
                 <h6 className="text-2xl">CAD DRAFTING</h6>
 
             </div>
 
-            <div class="flex flex-col h-75 w-62 justify-center items-center gap-12 rounded-2xl bg-(--bg-color) shadow-[inset_-9px_9px_11px_#959595,inset_9px_-9px_11px_#ffffff] animate-indent scroll-view">
+            <div className="flex flex-col h-75 w-62 justify-center items-center gap-12 rounded-2xl bg-(--bg-color) shadow-[inset_-9px_9px_11px_#959595,inset_9px_-9px_11px_#ffffff] animate-indent scroll-view">
 
-                <img src="Icons/coding.png" alt="code" className="skills"/>
+                <Image
+                    src='/images/Services/coding.png'
+                    alt='coding'
+                    width={100}  
+                    height={100}
+                /> 
                 <h6 className="text-2xl">WEB DESIGN</h6>
 
             </div>    

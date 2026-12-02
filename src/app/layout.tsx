@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import "./globals.css";
-import { monad, poppins } from "@/config/fonts/fonts";
+import { monad, poppins } from "@/data/fonts/fonts";
 
 export const metadata: Metadata = {
   title: "Castre",

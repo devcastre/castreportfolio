@@ -13,6 +13,12 @@
 @theme {
   --animate-bulg: bulg-animate linear;
   --animate-indent: indent-animate linear;
+  --animate-led-breathe: led-breathe 2s ease-in-out infinite;
+
+  @keyframes led-breathe {
+    0%, 100% { filter: brightness(1); }
+    50%      { filter: brightness(1.25); }
+  }
 
   @keyframes bulg-animate {
     0%   { box-shadow: none; }
@@ -33,11 +39,11 @@
 
 :root{
 
-  --bg-color: #e1e1e1;
+  --bg-color: #d1d1d1;
   --shadow-color: #bababa;
   --text-color: #101010;
   --primary-color: #ffffff;
-  --secondary-color: #ae070f;
+  --secondary-color: #8b0000;
   
 }
 
