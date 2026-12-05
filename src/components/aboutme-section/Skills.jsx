@@ -7,7 +7,7 @@ export default function Skills() {
         <h1 className="my-16">SERVICES</h1>
         <div className="grid grid-cols-3 gap-20">
 
-            <div className="flex flex-col h-75 w-62 justify-center items-center gap-12 rounded-2xl bg-(--bg-color) shadow-[inset_-9px_9px_11px_#959595,inset_9px_-9px_11px_#ffffff] animate-indent scroll-view">
+            <div className="flex flex-col h-75 w-62 justify-center items-center gap-12 rounded-2xl bg-(--bg-color) shadow-[inset_-9px_9px_11px_var(--shadow-color),inset_9px_-9px_11px_var(--light-color)] animate-indent scroll-view">
 
 
                 <Image
@@ -20,7 +20,7 @@ export default function Skills() {
 
             </div>
 
-            <div className="flex flex-col h-75 w-62 justify-center items-center gap-12 rounded-2xl bg-(--bg-color) shadow-[inset_-9px_9px_11px_#959595,inset_9px_-9px_11px_#ffffff] animate-indent scroll-view">
+            <div className="flex flex-col h-75 w-62 justify-center items-center gap-12 rounded-2xl bg-(--bg-color) shadow-[inset_-9px_9px_11px_var(--shadow-color),inset_9px_-9px_11px_var(--light-color)] animate-indent scroll-view">
 
                 <Image
                     src='/images/Services/drafting.png'
@@ -32,7 +32,7 @@ export default function Skills() {
 
             </div>
 
-            <div className="flex flex-col h-75 w-62 justify-center items-center gap-12 rounded-2xl bg-(--bg-color) shadow-[inset_-9px_9px_11px_#959595,inset_9px_-9px_11px_#ffffff] animate-indent scroll-view">
+            <div className="flex flex-col h-75 w-62 justify-center items-center gap-12 rounded-2xl bg-(--bg-color) shadow-[inset_-9px_9px_11px_var(--shadow-color),inset_9px_-9px_11px_var(--light-color)] animate-indent scroll-view">
 
                 <Image
                     src='/images/Services/coding.png'

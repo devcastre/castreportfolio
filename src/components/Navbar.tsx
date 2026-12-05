@@ -1,6 +1,6 @@
 "use client";
 
-import { navLinks } from "@/data/navlinks/navlinks";
+import { navLinks } from "@/data/navlinks";
 import { useEffect, useState } from "react";
 
 

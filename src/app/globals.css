@@ -22,12 +22,12 @@
 
   @keyframes bulg-animate {
     0%   { box-shadow: none; }
-    100% { box-shadow: -9px 9px 11px var(--shadow-color), 9px -9px 11px var(--primary-color); }
+    100% { box-shadow: -9px 9px 11px var(--shadow-color), 9px -9px 11px var(--light-color); }
   }
 
   @keyframes indent-animate {
     0%   { box-shadow: none; }
-    100% { box-shadow: inset -9px 9px 11px var(--shadow-color), inset 9px -9px 11px var(--primary-color); }
+    100% { box-shadow: inset -9px 9px 11px var(--shadow-color), inset 9px -9px 11px var(--light-color); }
   }
 }
 
@@ -40,8 +40,9 @@
 :root{
 
   --bg-color: #d1d1d1;
-  --shadow-color: #bababa;
+  --shadow-color: #959595;
   --text-color: #101010;
+  --light-color: #ffffff99;
   --primary-color: #ffffff;
   --secondary-color: #8b0000;
   
@@ -49,6 +50,7 @@
 
 body{
   font-family: var(--font-monad);
+  color: var(--text-color)
 }
 
 @layer base {

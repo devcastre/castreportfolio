@@ -1,6 +1,6 @@
 
 import SoftwareUI from '@/components/aboutme-section/SoftwareUI'
-import {softwares} from '@/data/softwares/softwares'
+import {softwares} from '@/data/softwares'
 
 export default function Tools() {
   return (
