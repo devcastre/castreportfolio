@@ -13,10 +13,10 @@ export default function TabButton({
   onClick,
 }: TabButtonProps) {
   const base =
-    "relative z-0 cursor-pointer rounded-full px-6 py-[0.6rem] text-base font-poppins transition-all duration-300 ease-out";
+    "relative z-0 cursor-pointer rounded-full px-6 py-[0.6rem] text-sm md:text-base font-poppins transition-all duration-300 ease-out";
   const state = isActive
     ? "text-(--secondary-color) font-semibold bg-transparent"
-    : "font-normal text-black hover:text-(--secondary-color)";
+    : "font-normal text-(--text-color) hover:text-(--secondary-color)";
 
   return (
     <button

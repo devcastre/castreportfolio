@@ -2,7 +2,7 @@ export default function SoftwareUI({ software }) {
   return (
     <div
       tabIndex={0}
-      className="group relative isolate size-28 outline-none">
+      className="group relative isolate size-28 outline-none zoom-75 md:zoom-90 xl:zoom-100">
       <div
         className="
           absolute inset-0 flex items-center justify-center

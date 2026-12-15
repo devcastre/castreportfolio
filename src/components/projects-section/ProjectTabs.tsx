@@ -22,7 +22,7 @@ export default function ProjectTabs() {
   return (
     <div className="w-full bg-(--bg-color) flex flex-col gap-12 items-center">
       <div role="tablist" className="relative flex flex-row gap-8 p-2 bg-(--bg-color) rounded-full shadow-[inset_-2px_2px_0_var(--hi-edge),inset_1px_-1px_0_var(--lo-edge),-11px_11px_22px_var(--blur-dark),11px_-11px_22px_var(--blur-light)]">
-        <div className="relative flex flex-row gap-8 bg-(--bg-color)/25 rounded-full shadow-[inset_-3px_3px_2px_var(--lo-edge),inset_3px_-3px_2px_var(--hi-edge)]">
+        <div className="relative flex flex-row gap-0 md:gap-8 bg-(--bg-color)/25 rounded-full shadow-[inset_-3px_3px_2px_var(--lo-edge),inset_3px_-3px_2px_var(--hi-edge)]">
           <TabIndicator />
           {tabs.map((tab) => (
             <TabButton
@@ -41,7 +41,7 @@ export default function ProjectTabs() {
           .map((tab) => (
             <ul key={tab.key} className="bg-(--bg-color) flex flex-wrap gap-12 justify-center">
               {tab.items.map((item) => (
-                <li key={item.id} className="relative w-96 h-fit rounded-3xl p-3 bg-(--bg-color) flex flex-col shadow-[inset_-2px_2px_0_var(--hi-edge),inset_1px_-1px_0_var(--lo-edge),-11px_11px_22px_var(--blur-dark),11px_-11px_22px_var(--blur-light)]">
+                <li key={item.id} className="relative zoom-75 md:zoom-90 xl:zoom-100 w-96 h-fit rounded-3xl p-3 bg-(--bg-color) flex flex-col shadow-[inset_-2px_2px_0_var(--hi-edge),inset_1px_-1px_0_var(--lo-edge),-11px_11px_22px_var(--blur-dark),11px_-11px_22px_var(--blur-light)]">
                   {item.url ? (
                     <div className="relative group overflow-hidden rounded-[20px]">
                       <Image

@@ -39,11 +39,21 @@
 
 :root{
 
+  /* light mode */
+
+  /* --bg-color: #d1d1d1;
+  --text-color: #101010;
+  --primary-color: #ffffff;
+  --secondary-color: #8b0000;
+  --form-color: linear-gradient(72deg,#320000,#7a0000,#d62828); */
+
+  /* dark mode */
+
   --bg-color: #2e2e2e;
   --text-color: #efefef;
   --primary-color: #ffffff;
   --secondary-color: #e09916;
-  --t-color: #00ffaa;
+  --form-color: linear-gradient(72deg, #5C4300, #B8860B, #FFD700);
 
   /* bg shadowing*/
 
