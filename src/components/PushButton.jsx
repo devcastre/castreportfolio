@@ -1,7 +1,5 @@
 'use client';
 
-// Collapses any whitespace (including \r\n vs \n) into single spaces,
-// so server and client always produce the exact same className string.
 const cx = (s) => s.replace(/\s+/g, " ").trim();
 
 export default function PushButton({

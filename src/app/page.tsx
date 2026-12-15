@@ -12,7 +12,7 @@ export default function Home() {
     <>
       <Navbar />
 
-      <main className='bg-(--bg-color) flex flex-col xl:gap-46 lg:gap-38 sm:gap-30 gap-22'>
+      <main className='bg-(--bg-color) flex flex-col'>
         <HeroSection />
         <AboutSection />
         <ProjectSection />

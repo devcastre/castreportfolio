@@ -22,12 +22,12 @@
 
   @keyframes bulg-animate {
     0%   { box-shadow: none; }
-    100% { box-shadow: -9px 9px 11px var(--shadow-color), 9px -9px 11px var(--light-color); }
+    100% { box-shadow: inset -2px 2px 0 var(--hi-edge), inset 2px -2px 0 var(--lo-edge), -11px 11px 22px var(--blur-dark), 11px -11px 22px var(--blur-light) }
   }
 
   @keyframes indent-animate {
     0%   { box-shadow: none; }
-    100% { box-shadow: inset -9px 9px 11px var(--shadow-color), inset 9px -9px 11px var(--light-color); }
+    100% { box-shadow: inset -9px 9px 11px var(--lo-edge), inset 9px -9px 11px var(--hi-edge); }
   }
 }
 
@@ -39,12 +39,39 @@
 
 :root{
 
-  --bg-color: #d1d1d1;
-  --shadow-color: #959595;
-  --text-color: #101010;
-  --light-color: #ffffff99;
+  --bg-color: #2e2e2e;
+  --text-color: #efefef;
   --primary-color: #ffffff;
-  --secondary-color: #8b0000;
+  --secondary-color: #e09916;
+  --t-color: #00ffaa;
+
+  /* bg shadowing*/
+
+  --hi-edge: color-mix(in srgb, var(--bg-color), white 30%);
+  --blur-light: color-mix(in srgb, var(--bg-color), white 18%);
+
+  --lo-edge: color-mix(in srgb, var(--bg-color), black 45%);
+  --edge: color-mix(in srgb, var(--bg-color), black 60%);
+  --blur-dark: color-mix(in srgb, var(--bg-color), black 55%);
+
+  /* secondary-color */
+
+  --hi-REDedge: color-mix(in srgb, var(--secondary-color), white 30%);
+  --lo-REDedge: color-mix(in srgb, var(--secondary-color), black 45%);
+
+  --led: var(--secondary-color);
+  --led-mid: color-mix(in srgb, var(--secondary-color), transparent 50%);
+  --led-soft: color-mix(in srgb, var(--secondary-color), transparent 75%);
+
+  /* transparent shadowing */
+
+  --hi: rgb(255 255 255 / 30%);
+
+  --lo: rgb(0 0 0 / 25%);
+  --edge: rgb(0 0 0 / 45%);
+
+  --glow-dark: rgb(0 0 0 / 35%);
+  --glow-light: rgb(255 255 255 / 20%);  
   
 }
 
@@ -64,3 +91,5 @@ body{
   h6 { @apply text-base font-medium mb-1; }
   
 }
+
+

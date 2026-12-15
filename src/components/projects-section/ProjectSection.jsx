@@ -1,26 +1,13 @@
 
+import ProjectTabs from "@/components/projects-section/ProjectTabs";
+
 
 export default function ProjectSection() {
 
   return (
-    <section
-      id="projects"
-      data-section
-      className="flex min-h-screen items-center justify-center bg-neutral-950 px-6 text-white"
-    >
-      <div className="max-w-4xl text-center">
-        <p className="mb-4 text-teal-400">
-          ProjectSection
-        </p>
-
-        <h1 className="text-5xl font-bold md:text-7xl">
-          Building Digital Experiences
-        </h1>
-
-        <p className="mt-6 text-gray-400">
-          Frontend Developer | Next.js | React
-        </p>
-      </div>
+    <section id="projects" data-section className="flex flex-col max-w-8xl min-h-screen items-center bg-(--bg-color) px-6 py-16 2xl:mx-80 xl:mx-40 md:mx-8 mx-0 gap-8">
+      <h1 className='my-16 text-(--text-color)'>PROJECTS</h1>
+      <ProjectTabs/>
     </section>
   );
 }
